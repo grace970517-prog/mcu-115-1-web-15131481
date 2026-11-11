@@ -11,33 +11,33 @@
       <header>
         <div class="container">
           <div class="header-inner">
-           <div class="header-brand">
-            <h3 class="site-title">電子商城</h3>
-            <nav>
+            <div class="header-brand">
+              <h3 class="site-title">電子商城</h3>
+              <nav>
                 <a href="#">首頁</a>
                 <a href="#">最新上架</a>
                 <a href="#">暢銷排行</a>
                 <a href="#">主題專區</a>
                 <a href="#">會員中心</a>
               </nav>
-              </div>
+            </div>
             <div class="header-actions">
-    <label for="book-search">查詢</label>
-    <div class="search">
-      <input id="book-search" type="search" placeholder="查詢書名、作者..." />
-      <button type="button" aria-label="搜尋">
-        <span class="material-symbols-outlined" aria-hidden="true">search</span>
-      </button>
-    </div>
-    <button type="button" aria-label="我的最愛">
-      <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
-    </button>
-    <button type="button" aria-label="購物車">
-      <span class="material-symbols-outlined" aria-hidden="true">shopping_cart</span>
-    </button>
-  </div>
-           </div>
+              <label for="book-search">查詢</label>
+              <div class="search">
+                <input id="book-search" type="search" placeholder="查詢書名、作者..." />
+                <button type="button" aria-label="搜尋">
+                  <span class="material-symbols-outlined" aria-hidden="true">search</span>
+                </button>
+              </div>
+              <button type="button" aria-label="我的最愛">
+                <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+              </button>
+              <button type="button" aria-label="購物車">
+                <span class="material-symbols-outlined" aria-hidden="true">shopping_cart</span>
+              </button>
+            </div>
           </div>
+        </div>
       </header>
       <div class="main">
         <div class="container">
@@ -45,51 +45,57 @@
             <aside class="category-sidebar">
               <h2 id="category-title">書籍分類</h2>
               <nav class="category-nav" aria-labelledby="category-title">
-    <a href="#" class="active" aria-current="true">
-      <span class="material-symbols-outlined" aria-hidden="true">auto_stories</span>
-      <span>文學小說</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">paid</span>
-      <span>商業理財</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">palette</span>
-      <span>藝術設計</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">groups</span>
-      <span>人文社科</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">psychology</span>
-      <span>心理勵志</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">escalator_warning</span>
-      <span>親子教養</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">cottage</span>
-      <span>生活風格</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">language</span>
-      <span>語言學習</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">school</span>
-      <span>考試參考書</span>
-    </a>
-    <a href="#">
-      <span class="material-symbols-outlined" aria-hidden="true">history_edu</span>
-      <span>童書/青少年文學</span>
-    </a>
-  </nav>
+                <a href="#" class="active" aria-current="true">
+                  <span class="material-symbols-outlined" aria-hidden="true">auto_stories</span>
+                  <span>文學小說</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">paid</span>
+                  <span>商業理財</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">palette</span>
+                  <span>藝術設計</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+                  <span>人文社科</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">psychology</span>
+                  <span>心理勵志</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">escalator_warning</span>
+                  <span>親子教養</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">cottage</span>
+                  <span>生活風格</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">language</span>
+                  <span>語言學習</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">school</span>
+                  <span>考試參考書</span>
+                </a>
+                <a href="#">
+                  <span class="material-symbols-outlined" aria-hidden="true">history_edu</span>
+                  <span>童書/青少年文學</span>
+                </a>
+              </nav>
             </aside>
             <main class="book-main">
-              <h1>書籍列表</h1>
-              <p>商品卡片將於後續課程加入。</p>
+              <h1>文學小說</h1>
+              <div class="tag">
+                <button type="button" class="selected">全部</button>
+                <button type="button">翻譯文學</button>
+                <button type="button">台灣文學</button>
+                <button type="button">推理/懸疑</button>
+                <button type="button">科幻/奇幻</button>
+              </div>
             </main>
           </div>
         </div>
@@ -97,15 +103,15 @@
       <footer>
         <div class="container">
           <div class="footer-inner">
-          <nav class="footer-nav" aria-label="頁尾導覽">
+            <nav class="footer-nav" aria-label="頁尾導覽">
               <a href="#">首頁</a>
               <a href="#">最新上架</a>
               <a href="#">暢銷排行</a>
               <a href="#">主題專區</a>
               <a href="#">會員中心</a>
             </nav>
-          <p>Copyright 2025 電子商城版權所有</p>
-        </div>
+            <p>Copyright 2025 電子商城版權所有</p>
+          </div>
         </div>
       </footer>
     </section>
