@@ -1,7 +1,7 @@
-@use "./common";
+@use "../common";
 header {
   border-bottom: solid 1px var(--border-color);
-background-color: var(--background-color);
+  background-color: var(--background-color);
   position: sticky;
   top: 0;
   z-index: 50;
@@ -64,7 +64,6 @@ background-color: var(--background-color);
         border-bottom-right-radius: 1rem;
         @include common.buttonStyle;
         background-color: var(--gray-color-100);
-        
       }
     }
 
@@ -76,7 +75,7 @@ background-color: var(--background-color);
 
     button {
       background-color: transparent;
-      @include common.buttonStyle;;
+      @include common.buttonStyle;
       color: var(--text-color);
       display: inline-flex;
       align-items: center;
