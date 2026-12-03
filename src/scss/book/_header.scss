@@ -8,17 +8,22 @@ header {
   z-index: 50;
 
   div.container > div {
-    gap: 2rem;
+    min-height: 4rem;
+    height: auto;
+    padding-block: 0.5rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
   }
 
   .book-brand {
     margin: 0px;
-    @include common.fontStyle(1.25rem, 700, 1.75rem);
+    @include common.fontStyle(var(--header-heading-font-size), 700, 1.75rem);
     color: var(--primary-color);
   }
   nav {
     display: var(--nav-display);
-    gap: 1.5rem;
+    gap: var(--nav-gap);
+    flex-wrap: wrap;
     .active {
       position: relative;
       color: var(--primary-color);

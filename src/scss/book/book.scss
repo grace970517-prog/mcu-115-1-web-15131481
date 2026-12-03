@@ -32,3 +32,23 @@ body {
 main.wrapper {
   overflow-wrap: anywhere;
 }
+@media (max-width: 640px) {
+  html {
+    --book-header-offset: 8rem;
+  }
+
+  header nav {
+    display: flex;
+    width: 100%;
+    gap: 0.75rem;
+  }
+}
+
+footer {
+  padding-inline: 1rem;
+  text-align: center;
+}
+
+footer nav {
+  flex-wrap: wrap;
+}
