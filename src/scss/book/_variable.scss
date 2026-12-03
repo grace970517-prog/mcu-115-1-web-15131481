@@ -1,0 +1,24 @@
+:root {
+  --header-heading-font-size: 1.25rem;
+  --nav-display: flex;
+  --nav-gap: 1.5rem;
+  --home-heading-font-size: 2rem;
+  --home-image-width: 300px;
+  --about-flex-justify-content: space-between;
+  --introduce-width: 50%;
+  --introduce-card-margin-left: 4rem;
+  --skills-margin-right: 4rem;
+  --skills-width: 50%;
+
+  @media (max-width: 1024px) {
+    --home-heading-font-size: 1.5rem;
+    --home-image-width: 250px;
+    --about-flex-direction: column;
+    --about-flex-justify-content: center;
+    --about-align-items: center;
+    --introduce-width: 65%;
+    --introduce-card-margin-left: 0rem;
+    --skills-margin-right: 0rem;
+    --skills-width: 65%;
+  }
+}
