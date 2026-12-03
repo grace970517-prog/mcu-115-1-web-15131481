@@ -21,4 +21,12 @@
     --skills-margin-right: 0rem;
     --skills-width: 65%;
   }
+  @media (max-width: 640px) {
+    --container-padding-left: 1.5rem;
+    --container-padding-right: 1.5rem;
+    --header-heading-font-size: 1rem;
+    --nav-gap: 0.75rem;
+    --introduce-width: 90%;
+    --skills-width: 90%;
+  }
 }
